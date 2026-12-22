@@ -11,7 +11,7 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-mitos-plugin = { git = "https://github.com/mitos-editor/mitos", rev = "b83c04e0b9b31c83cc751b1f32e7ffbfb73d6239" }
+mitos-plugin = { git = "https://github.com/mitos-editor/mitos", rev = "be82d3cb7cd94ad86cade125eff38fd0a5da750d" }
 
 [profile.release]
 opt-level = "s"
