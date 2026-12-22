@@ -6,9 +6,10 @@ Flash extends the selection, just like Mitos’s built-in character motions.
 ## Try it
 
 Flash requires a build of Mitos with [interactive plugin motions](https://github.com/mitos-editor/mitos/pull/1371).
+Use plugin API 0.2.0. Check your version with `ms --health --summary`.
 The plugin API is experimental.
 
-Download the `plugin` artifact from a successful [CI run on main](https://github.com/mitos-editor/flash.ms/actions/workflows/ci.yml?query=branch%3Amain).
+Download the `plugin` artifact from a successful [CI run](https://github.com/mitos-editor/flash.ms/actions/workflows/ci.yml) for this revision.
 Unzip it, then run this command in the directory containing `flash.tar.gz`.
 
 ```sh

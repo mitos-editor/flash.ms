@@ -92,9 +92,11 @@ dependencies = [
 
 [[package]]
 name = "mitos-plugin"
-version = "0.1.0"
-source = "git+https://github.com/mitos-editor/mitos?rev=b83c04e0b9b31c83cc751b1f32e7ffbfb73d6239#b83c04e0b9b31c83cc751b1f32e7ffbfb73d6239"
+version = "0.2.0"
+source = "git+https://github.com/mitos-editor/mitos?rev=ffef85b2e754582476e0516105976d2500851b4c#ffef85b2e754582476e0516105976d2500851b4c"
 dependencies = [
+ "serde",
+ "serde_json",
  "wit-bindgen",
 ]
 
@@ -139,6 +141,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
 dependencies = [
  "serde_core",
+ "serde_derive",
 ]
 
 [[package]]
