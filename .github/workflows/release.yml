@@ -23,4 +23,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh release create "$GITHUB_REF_NAME" flash.tar.gz --verify-tag --generate-notes --title "$GITHUB_REF_NAME"
+        run: gh release create "$GITHUB_REF_NAME" flash.tar.gz --verify-tag --prerelease=${{ contains(github.ref_name, '-') }} --generate-notes --title "$GITHUB_REF_NAME"
